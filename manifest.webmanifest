@@ -1,0 +1,17 @@
+{
+  "name": "CashPlay Rewards",
+  "short_name": "CashPlay",
+  "description": "Play, take on challenges and discover eligible rewards.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f3f7f5",
+  "theme_color": "#087f5b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
